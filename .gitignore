@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+venv/
+
+# Secrets
+.env
+
+# Python artifacts
+__pycache__/
+
+# React build output
+build/
